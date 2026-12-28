@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SpendWise - Add Transaction</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <h1>Add Transaction</h1>
+
+        <p>Enter your income or expense details.</p>
+
+        <form action="#" method="POST">
+
+            <label for="title">Transaction Title</label>
+            <input type="text" id="title" name="title"
+                placeholder="e.g. Grocery Shopping" required>
+
+            <label for="amount">Amount (₹)</label>
+            <input type="number" id="amount" name="amount"
+                placeholder="Enter amount" min="0.01" step="0.01" required>
+
+            <label for="type">Transaction Type</label>
+            <select id="type" name="type" required>
+                <option value="">Select Type</option>
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+
+            <label for="category">Category</label>
+            <select id="category" name="category" required>
+                <option value="">Select Category</option>
+                <option value="food">Food</option>
+                <option value="travel">Travel</option>
+                <option value="shopping">Shopping</option>
+                <option value="education">Education</option>
+                <option value="healthcare">Healthcare</option>
+                <option value="salary">Salary</option>
+                <option value="other">Other</option>
+            </select>
+
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="description">Description</label>
+            <textarea id="description" name="description"
+                placeholder="Enter additional details"></textarea>
+
+            <button type="submit" class="submit-button">
+                Save Transaction
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

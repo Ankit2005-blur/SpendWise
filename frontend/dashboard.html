@@ -1,0 +1,139 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SpendWise - Expense Tracker</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2 class="logo">SpendWise</h2>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">Transactions</a>
+                <a href="#">Budgets</a>
+                <a href="#">Reports</a>
+                <a href="#">Settings</a>
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="header">
+
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back! Here's your financial overview.</p>
+                </div>
+
+                <a href="add-transaction.html" class="add-button">
+    + Add Transaction
+</a>
+
+            </header>
+
+
+            <!-- Summary Cards -->
+            <section class="summary-cards">
+
+                <div class="card">
+                    <h3>Total Income</h3>
+                    <h2>₹50,000</h2>
+                    <p>Monthly income</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Expenses</h3>
+                    <h2>₹18,500</h2>
+                    <p>Monthly expenses</p>
+                </div>
+
+                <div class="card">
+                    <h3>Available Balance</h3>
+                    <h2>₹31,500</h2>
+                    <p>Remaining balance</p>
+                </div>
+
+                <div class="card">
+                    <h3>Monthly Budget</h3>
+                    <h2>₹25,000</h2>
+                    <p>Budget limit</p>
+                </div>
+
+            </section>
+
+<!-- Recent Transactions -->
+<section class="transactions-section">
+
+    <div class="section-header">
+        <h2>Recent Transactions</h2>
+        <a href="#">View All</a>
+    </div>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Transaction</th>
+                <th>Category</th>
+                <th>Date</th>
+                <th>Type</th>
+                <th>Amount</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Grocery Shopping</td>
+                <td>Food</td>
+                <td>28 Dec 2026</td>
+                <td class="expense">Expense</td>
+                <td class="expense">-₹2,500</td>
+            </tr>
+
+            <tr>
+                <td>Monthly Salary</td>
+                <td>Salary</td>
+                <td>27 Dec 2026</td>
+                <td class="income">Income</td>
+                <td class="income">+₹50,000</td>
+            </tr>
+
+            <tr>
+                <td>Electricity Bill</td>
+                <td>Bills</td>
+                <td>25 Dec 2026</td>
+                <td class="expense">Expense</td>
+                <td class="expense">-₹1,200</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+
+        </main>
+
+    </div>
+
+</body>
+</html>
