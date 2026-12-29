@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpendWise - Budgets</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2 class="logo">SpendWise</h2>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="transactions.html">Transactions</a>
+                <a href="budgets.html" class="active">Budgets</a>
+                <a href="reports.html">Reports</a>
+                <a href="#">Settings</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="header">
+                <div>
+                    <h1>Budget Management</h1>
+                    <p>Plan your spending and stay within limits.</p>
+                </div>
+
+                <button class="add-button">+ Create Budget</button>
+            </header>
+
+            <section class="summary-cards">
+
+                <div class="card">
+                    <h3>Total Budget</h3>
+                    <h2>₹25,000</h2>
+                    <p>Monthly budget</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Spent</h3>
+                    <h2>₹18,500</h2>
+                    <p>Amount used</p>
+                </div>
+
+                <div class="card">
+                    <h3>Remaining</h3>
+                    <h2>₹6,500</h2>
+                    <p>Available budget</p>
+                </div>
+
+                <div class="card">
+                    <h3>Budget Usage</h3>
+                    <h2>74%</h2>
+                    <p>Budget consumed</p>
+                </div>
+
+            </section>
+
+            <section class="budget-section">
+
+                <h2>Category Budgets</h2>
+
+                <div class="budget-card">
+                    <div class="budget-heading">
+                        <h3>Food</h3>
+                        <span>₹4,000 / ₹5,000</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress food"></div>
+                    </div>
+                    <p>₹1,000 remaining</p>
+                </div>
+
+                <div class="budget-card">
+                    <div class="budget-heading">
+                        <h3>Travel</h3>
+                        <span>₹3,500 / ₹4,000</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress travel"></div>
+                    </div>
+                    <p>₹500 remaining</p>
+                </div>
+
+                <div class="budget-card">
+                    <div class="budget-heading">
+                        <h3>Shopping</h3>
+                        <span>₹6,000 / ₹5,000</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress shopping"></div>
+                    </div>
+                    <p class="expense">Budget exceeded by ₹1,000</p>
+                </div>
+
+                <div class="budget-card">
+                    <div class="budget-heading">
+                        <h3>Education</h3>
+                        <span>₹2,000 / ₹5,000</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress education"></div>
+                    </div>
+                    <p>₹3,000 remaining</p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
