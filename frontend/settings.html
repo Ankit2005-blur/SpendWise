@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | SpendWise</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2>SpendWise</h2>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="transactions.html">Transactions</a>
+                <a href="budgets.html">Budgets</a>
+                <a href="reports.html">Reports</a>
+                <a href="settings.html" class="active">Settings</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="top-header">
+                <h1>Settings</h1>
+                <p>Manage your account and preferences.</p>
+            </header>
+
+            <section class="settings-section">
+                <h2>Profile Settings</h2>
+
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name">
+
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email">
+            </section>
+
+            <section class="settings-section">
+                <h2>Preferences</h2>
+
+                <label>Currency</label>
+                <select>
+                    <option>Indian Rupee (₹)</option>
+                    <option>US Dollar ($)</option>
+                    <option>Euro (€)</option>
+                </select>
+
+                <label>Monthly Budget</label>
+                <input type="number" placeholder="Enter monthly budget">
+            </section>
+
+            <button class="add-button">Save Changes</button>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

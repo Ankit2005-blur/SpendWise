@@ -463,4 +463,48 @@ td {
     }
 }
 
+/* Settings Page */
+
+.settings-section {
+    background: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    max-width: 700px;
+}
+
+.settings-section h2 {
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.settings-section label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: 600;
+}
+
+.settings-section input,
+.settings-section select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.settings-section input:focus,
+.settings-section select:focus {
+    outline: none;
+    border-color: #4f46e5;
+}
+
+.settings-section + .add-button {
+    border: none;
+    cursor: pointer;
+    padding: 12px 25px;
+}
+
 
